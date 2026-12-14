@@ -7,5 +7,5 @@ export const site = {
   appStoreUrl: 'https://apps.apple.com/app/id6774378040',
   appStoreId: '6774378040',
   description:
-    'Make a deck in seconds, study with a swipe, and bring cards in from a Google Sheet or a CSV file. On iPhone, with Android coming soon.',
+    'Make a deck in seconds, study with a swipe, and bring cards in from a Google Sheet or a CSV file. Free, with no ads and no account. On iPhone, with Android coming soon.',
 };
